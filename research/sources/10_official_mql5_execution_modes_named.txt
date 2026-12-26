@@ -1,0 +1,12 @@
+Source: MQL5 Reference, Order Properties
+URL: https://www.mql5.com/en/docs/constants/tradingconstants/orderproperties
+Retrieved: 2026-12-26
+Class: official
+Note: Correction supplement to 05_official_mql5_order_properties_execution.txt. Each excerpt below includes the execution mode name together with its description, so the correspondence can be verified from this file alone.
+Verbatim excerpts:
+"Price execution mode can be obtained from the SYMBOL_TRADE_EXEMODE symbol property containing the combination of flags from the ENUM_SYMBOL_TRADE_EXECUTION enumeration."
+"Execution mode (Request Execution) | Executing a market order at the price previously received from the broker. Prices for a certain market order are requested from the broker before the order is sent. Upon receiving the prices, order execution at the given price can be either confirmed or rejected. | SYMBOL_TRADE_EXECUTION_REQUEST"
+"Instant Execution (Instant Execution) | Executing a market order at the specified price immediately. When sending a trade request to be executed, the platform automatically adds the current prices to the order. If the broker accepts the price, the order is executed. If the broker does not accept the requested price, a "Requote" is sent — the broker returns prices, at which this order can be executed. | SYMBOL_TRADE_EXECUTION_INSTANT"
+"Market Execution (Market Execution) | A broker makes a decision about the order execution price without any additional discussion with the trader. Sending the order in such a mode means advance consent to its execution at this price. | SYMBOL_TRADE_EXECUTION_MARKET"
+"Exchange Execution (Exchange Execution) | Trade operations are executed at the prices of the current market offers. | SYMBOL_TRADE_EXECUTION_EXCHANGE"
+"In case of pending orders, the ORDER_FILLING_RETURN filling type should be used regardless of an execution type ( SYMBOL_TRADE_EXEMODE ), since such orders are not meant for execution at the time of sending."

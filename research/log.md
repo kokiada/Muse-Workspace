@@ -37,3 +37,4 @@
 ## 止めどきの判定
 論点1〜3のいずれにも〔本人〕〔観察〕〔論文〕のいずれかが付き、新規検索で同じ顔ぶれ（MQL5販売系列、鑑定所、SHINCO、Smales系論文）が繰り返し出るようになったため、この周回はここで止める。未取得分は上のとおり明記。
 - 09_official_mql5_order_properties_execution.txt（公式、注文と約定の決まり）
+- 10_official_mql5_execution_modes_named.txt（公式、注文が決まる方式の名前と説明）
