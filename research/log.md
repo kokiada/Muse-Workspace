@@ -10,3 +10,4 @@
 - cycle3はNO TRADE、候補0件で終わった。記録は `cycles/cycle-003.md` にある。
 - cycle4では、設定を凍結し、MetaQuotes-Demoのスプレッド実測で同じ標本を再評価する。
 - cycle4はNO TRADEで、PMフィキシング後の順張り系統を棄却した。実スプレッドはHistDataの値であり、MetaQuotes-Demoの実測は未実施である。記録は `cycles/cycle-004.md` にある。
+- ゆいの一次情報4件を research/sources/05から08へ入れた。Kedge/Hawser、note鑑定、SHINCO費用集計、指標発表の論文である。
