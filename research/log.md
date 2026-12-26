@@ -9,3 +9,4 @@
 - 判定フィードをMetaQuotes-Demoに固定した。記録は `decisions/2026-12-26-judgment-feed.md` にある。
 - cycle3はNO TRADE、候補0件で終わった。記録は `cycles/cycle-003.md` にある。
 - cycle4では、設定を凍結し、MetaQuotes-Demoのスプレッド実測で同じ標本を再評価する。
+- cycle4はNO TRADEで、PMフィキシング後の順張り系統を棄却した。実スプレッドはHistDataの値であり、MetaQuotes-Demoの実測は未実施である。記録は `cycles/cycle-004.md` にある。
