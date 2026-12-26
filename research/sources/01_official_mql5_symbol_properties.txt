@@ -1,0 +1,20 @@
+Source: MQL5 Reference, Symbol Properties
+URL: https://www.mql5.com/en/docs/constants/environment_state/marketinfoconstants
+Retrieved: 2026-12-26
+Class: official
+Verbatim excerpts:
+| SYMBOL_SPREAD_FLOAT | Indication of a floating spread | bool |
+| SYMBOL_SPREAD | Spread value in points | int |
+| SYMBOL_TRADE_EXEMODE | Deal execution mode | ENUM_SYMBOL_TRADE_EXECUTION |
+| SYMBOL_SWAP_MODE | Swap calculation model | ENUM_SYMBOL_SWAP_MODE |
+| SYMBOL_SWAP_ROLLOVER3DAYS | The day of week to charge 3-day swap rollover | ENUM_DAY_OF_WEEK |
+| SYMBOL_BID | Bid - best sell offer | double |
+| SYMBOL_ASK | Ask - best buy offer | double |
+| SYMBOL_POINT | Symbol point value | double |
+| SYMBOL_TRADE_TICK_VALUE_LOSS | Calculated tick price for a losing position | double |
+| SYMBOL_TRADE_TICK_SIZE | Minimal price change | double |
+| SYMBOL_TRADE_CONTRACT_SIZE | Trade contract size | double |
+| SYMBOL_VOLUME_MIN | Minimal volume for a deal | double |
+| SYMBOL_VOLUME_STEP | Minimal volume change step for deal execution | double |
+| SYMBOL_SWAP_LONG | Long swap value | double |
+| SYMBOL_SWAP_SHORT | Short swap value | double |

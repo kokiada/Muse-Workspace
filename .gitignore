@@ -1,0 +1,11 @@
+.env
+.env.*
+*.key
+*.pem
+*secret*
+*credential*
+__pycache__/
+.venv/
+data/raw/
+*.csv
+*.parquet

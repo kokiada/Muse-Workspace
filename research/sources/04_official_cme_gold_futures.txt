@@ -1,0 +1,10 @@
+Source: CME Group, Gold Futures and Options fact card
+URL: https://www.cmegroup.com/market-regulation/files/gold-futures-and-options-fact-card.pdf
+Retrieved: 2026-12-26
+Class: official
+Scope: COMEX futures, not MT5 XAUUSD CFD
+Verbatim excerpts:
+"| CONTRACT SIZE  100 troy ounces |  |"
+"| PRICE QUOTATION  U.S. dollars and cents per troy ounce |  |"
+"| FLUCTUATION  $0.10 per troy ounce |  |"
+"### CONTRACT SIZE  10 troy ounces"

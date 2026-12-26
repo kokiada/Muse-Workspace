@@ -1,0 +1,10 @@
+Source: Batten et al. (2017), Stylized facts of intraday precious metals, PLoS ONE 12(4): e0174232
+URL: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0174232
+Retrieved: 2026-12-26
+Class: paper
+Sample stated in paper: May 2000 to April 2015, 5-minute frequency
+Verbatim excerpts:
+"while the bid-ask spread is at its lowest when European markets are open"
+"the mean BAS for gold and silver is fairly constant throughout the day"
+"volatility for gold is fairly constant up to 12 PM GMT and then increases slightly until 2 PM GMT"
+"highest volume of trades takes place round 11 AM GMT to 5 PM GMT when both markets are open"

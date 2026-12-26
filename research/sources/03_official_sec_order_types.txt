@@ -1,0 +1,9 @@
+Source: U.S. SEC Investor.gov, Types of Orders
+URL: https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work/types-orders
+Retrieved: 2026-12-26
+Class: official
+Scope note in source context: securities orders, not MT5 XAUUSD CFD
+Verbatim excerpts:
+"A limit order is an order to buy or sell a security at a specific price or better."
+"A buy limit order can only be executed at the limit price or lower"
+"a sell limit order can only be executed at the limit price or higher"
